@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#140b22" />
+  <title>رسالة إلى أسيل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="starsCanvas" aria-hidden="true"></canvas>
+
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+  <div class="orb orb-three"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-card">
+      <span class="loader-mark">✦</span>
+      <p id="loaderText">بنجهّز رسالة تليق باسم أسيل...</p>
+      <div class="loader-line"><span></span></div>
+    </div>
+  </div>
+
+  <main class="stage">
+    <section class="intro" id="intro">
+      <p class="eyebrow">رسالة هادئة جدًا</p>
+      <h1>مش كل الكلام بيتقال بصوت عالي.</h1>
+      <p class="intro-text">
+        في كلام لما يتقال باحترام، بيبان أجمل من ألف محاولة شرح.
+        اضغطي على الظرف… وخلي الرسالة تقول الباقي.
+      </p>
+
+      <button class="envelope-wrap" id="openEnvelope" aria-label="افتحي الرسالة">
+        <span class="tap-hint">اضغطي على الختم</span>
+        <span class="envelope" aria-hidden="true">
+          <span class="paper-peek">إلى أسيل</span>
+          <span class="flap"></span>
+          <span class="front"></span>
+          <span class="seal">A</span>
+        </span>
+      </button>
+    </section>
+
+    <section class="message hidden" id="message" aria-live="polite">
+      <div class="message-shell">
+        <div class="top-bar">
+          <span class="tag">إلى أسيل</span>
+          <div class="dots" id="dots"></div>
+        </div>
+
+        <article class="letter-card" id="letterCard">
+          <p class="chapter" id="chapter"></p>
+          <h2 id="headline"></h2>
+          <p class="letter-text" id="letterText"></p>
+        </article>
+
+        <div class="actions">
+          <button class="ghost-btn" id="prevBtn">رجوع</button>
+          <button class="main-btn" id="nextBtn">كمّلي</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="final hidden" id="final">
+      <div class="final-card">
+        <div class="moon">☾</div>
+        <p class="eyebrow">آخر الرسالة</p>
+        <h2>أسيل، خليكي مطمنة.</h2>
+        <p>
+          الرسالة دي مش معمولة عشان تضغط عليكي، ولا عشان تحطك في موقف.
+          معمولة عشان توصل معنى واحد بس: إن اللي جوايا كان محترم،
+          وإن مكانتك عندي أكبر من أي سوء فهم.
+        </p>
+        <p class="signature">— بكل احترام</p>
+        <div class="final-actions">
+          <button class="main-btn" id="replayBtn">اقريها تاني</button>
+          <button class="ghost-btn" id="sparkBtn">خليها تلمع ✦</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
